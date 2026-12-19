@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<title>Giriş</title>
+</head>
+<body>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}body{overflow-x:hidden}
+a{color:#B5520B}a:hover{color:#8A3E08}
+input:focus{outline:2px solid #F28C28;outline-offset:1px}
+</style>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F6F5F2; font-family: Inter, system-ui, sans-serif; color: #10161F; display: flex; flex-direction: column; padding: 56px 24px 32px; overflow: hidden">
+  <div style="display: flex; justify-content: space-between; align-items: center">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <div style="width: 40px; height: 40px; border-radius: 12px; background: #10161F; display: flex; align-items: center; justify-content: center">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F28C28" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"></path></svg>
+      </div>
+      <span style="font-weight: 800; font-size: 20px; letter-spacing: -0.02em">DryWasher</span>
+    </div>
+    <div role="group" aria-label="Dil" style="display: flex; gap: 2px; background: #EAE7E1; border-radius: 999px; padding: 3px">
+      <button style="min-width: 44px; height: 44px; border: 0; border-radius: 999px; background: #FFFFFF; color: #10161F; font: 700 13px Inter, system-ui, sans-serif; box-shadow: 0 1px 2px rgba(16,22,31,.12)" aria-pressed="true">AZ</button>
+      <button style="min-width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: #4A5361; font: 600 13px Inter, system-ui, sans-serif" aria-pressed="false">RU</button>
+      <button style="min-width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; color: #4A5361; font: 600 13px Inter, system-ui, sans-serif" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <div style="margin-top: 48px; display: flex; flex-direction: column; gap: 16px">
+    <div style="align-self: flex-start; background: #10161F; color: #F28C28; font-weight: 700; font-size: 13px; padding: 8px 12px; border-radius: 999px">İlk sifarişə 20% endirim</div>
+    <h1 style="margin: 0; font-size: 36px; line-height: 1.08; font-weight: 800; letter-spacing: -0.03em; text-wrap: balance">Maşınınız olduğu yerdə parıldasın</h1>
+    <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #4A5361">Susuz yuma evdə, ofisdə, iş yerinizdə. Sifariş verin, işçimiz ünvana gəlsin.</p>
+  </div>
+
+  <div style="margin-top: 36px; display: flex; flex-direction: column; gap: 20px">
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <label for="phone" style="font-size: 14px; font-weight: 600">Telefon nömrəsi</label>
+      <div style="display: flex; gap: 8px">
+        <div style="height: 56px; padding: 0 14px; display: flex; align-items: center; border-radius: 14px; background: #EAE7E1; font-size: 16px; font-weight: 600">+994</div>
+        <input id="phone" type="tel" value="50 123 45 67" style="flex: 1; min-width: 0; height: 56px; box-sizing: border-box; padding: 0 16px; border: 1.5px solid #D8D4CC; border-radius: 14px; background: #FFFFFF; font: 600 17px Inter, system-ui, sans-serif; color: #10161F">
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 8px">
+      <span id="codeLabel" style="font-size: 14px; font-weight: 600">SMS kod</span>
+      <div role="group" aria-labelledby="codeLabel" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px">
+        <input aria-label="1-ci rəqəm" inputmode="numeric" maxlength="1" value="4" style="height: 60px; box-sizing: border-box; text-align: center; border: 1.5px solid #10161F; border-radius: 14px; background: #FFFFFF; font: 700 22px Inter, system-ui, sans-serif; color: #10161F">
+        <input aria-label="2-ci rəqəm" inputmode="numeric" maxlength="1" value="8" style="height: 60px; box-sizing: border-box; text-align: center; border: 1.5px solid #10161F; border-radius: 14px; background: #FFFFFF; font: 700 22px Inter, system-ui, sans-serif; color: #10161F">
+        <input aria-label="3-cü rəqəm" inputmode="numeric" maxlength="1" value="1" style="height: 60px; box-sizing: border-box; text-align: center; border: 1.5px solid #10161F; border-radius: 14px; background: #FFFFFF; font: 700 22px Inter, system-ui, sans-serif; color: #10161F">
+        <input aria-label="4-cü rəqəm" inputmode="numeric" maxlength="1" value="" style="height: 60px; box-sizing: border-box; text-align: center; border: 2px solid #F28C28; border-radius: 14px; background: #FFFFFF; font: 700 22px Inter, system-ui, sans-serif; color: #10161F">
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+        <span style="font-size: 13px; line-height: 1.4; color: #4A5361">Kodu +994 50 123 45 67 nömrəsinə göndərdik</span>
+        <button disabled style="flex-shrink: 0; min-height: 44px; border: 0; background: transparent; padding: 0; font: 600 13px Inter, system-ui, sans-serif; color: #5B6573">Yenidən göndər · 0:42</button>
+      </div>
+    </div>
+  </div>
+
+  <div style="margin-top: auto; display: flex; flex-direction: column; gap: 14px">
+    <button style="height: 56px; border: 0; border-radius: 16px; background: #F28C28; color: #10161F; font: 700 17px Inter, system-ui, sans-serif">Daxil ol</button>
+    <p style="margin: 0; text-align: center; font-size: 13px; line-height: 1.4; color: #4A5361">Nömrəniz həm giriş, həm də işçinin sizinlə əlaqəsi üçündür.</p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:Inter,system-ui,sans-serif;background:#F6F5F2;color:#10161F;line-height:1.5}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+a{color:#B5520B}
+
+.top{background:#10161F;color:#FFFFFF}
+.top .wrap{padding-top:32px;padding-bottom:28px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px}
+.logo{width:32px;height:32px;border-radius:9px;background:#F28C28;color:#10161F;display:flex;align-items:center;justify-content:center;font-size:16px}
+.top h1{margin:18px 0 8px;font-size:clamp(30px,4.5vw,48px);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+.lead{margin:0;max-width:720px;font-size:17px;color:#C9CFD6}
+.note{margin:14px 0 0;max-width:720px;font-size:14px;color:#A9B3BF}
+.note strong{color:#F2F4F6;font-weight:600}
+
+.tabs{position:sticky;top:0;z-index:5;background:#10161F;border-top:1px solid #2D3A49}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+.tabs a{flex-shrink:0;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:12px;color:#DCE1E7;text-decoration:none;font-weight:600;font-size:15px}
+.tabs a:hover{background:#222D3A}
+.tabs a.on{background:#F28C28;color:#10161F}
+.tabs .n{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.12)}
+.tabs a.on .n{background:rgba(16,22,31,.14)}
+
+section.group{padding:44px 0 8px;scroll-margin-top:72px}
+.ghead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:6px}
+.ghead h2{margin:0;font-size:28px;letter-spacing:-.02em;font-weight:800;display:flex;align-items:center;gap:10px}
+.ghead h2 i{width:14px;height:14px;border-radius:4px;display:inline-block}
+.ghead span{font-size:14px;color:#4A5361;font-weight:600}
+.who{margin:0 0 22px;font-size:16px;color:#2F3845;max-width:760px}
+
+.grid{display:grid;gap:22px}
+.grid.phone{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(min(460px,100%),1fr))}
+
+.card{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:12px;background:#FFFFFF;border:1px solid #E3E0D9;border-radius:18px;padding:12px;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:#F28C28;box-shadow:0 6px 20px rgba(16,22,31,.08)}
+.card:focus-visible{outline:3px solid #F28C28;outline-offset:2px}
+.thumb{position:relative;overflow:hidden;border-radius:10px;background:#ECEAE5}
+.thumb iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none}
+.meta{display:flex;flex-direction:column;gap:4px;padding:0 4px 4px}
+.meta b{font-size:16px;display:flex;gap:8px;align-items:baseline}
+.meta b em{font-style:normal;font-size:13px;font-weight:700;color:#B5520B}
+.meta p{margin:0;font-size:14px;color:#4A5361}
+
+.foot{padding:48px 0 40px;font-size:13px;color:#5B6573}
+
+.viewer{position:fixed;inset:0;z-index:20;background:#0A0E14;display:flex;flex-direction:column}
+.viewer[hidden]{display:none}
+.vbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:12px clamp(12px,3vw,28px);color:#FFFFFF;border-bottom:1px solid #2D3A49}
+.vtitle{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 360px}
+.vtitle span:first-child{font-size:12px;font-weight:700;color:#F28C28;letter-spacing:.04em;text-transform:uppercase}
+.vtitle strong{font-size:18px}
+.vtitle span:last-child{font-size:14px;color:#C9CFD6}
+.vbtns{display:flex;align-items:center;gap:8px}
+.vbtns button,.vbtns a{min-width:44px;min-height:44px;border-radius:12px;border:1px solid #3A4859;background:#18212C;color:#FFFFFF;font:600 20px Inter,system-ui,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.vbtns a{font-size:14px;padding:0 14px}
+.vbtns button:hover,.vbtns a:hover{background:#222D3A}
+#vcount{font-size:14px;color:#C9CFD6;min-width:56px;text-align:center}
+.vbody{flex:1;overflow-x:hidden;overflow-y:auto;scrollbar-gutter:stable;display:flex;justify-content:center;align-items:flex-start;padding:20px}
+.vframe{position:relative;flex-shrink:0;border-radius:14px;overflow:hidden;background:#FFFFFF;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.vframe iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0}
