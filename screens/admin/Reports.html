@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<title>Hesabatlar</title>
+</head>
+<body>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}body{overflow-x:hidden}
+a{color:#B5520B}a:hover{color:#8A3E08}
+.nav a{display:flex;align-items:center;gap:10px;min-height:40px;padding:0 12px;border-radius:10px;color:#C9CFD6;text-decoration:none;font-size:14px;font-weight:500}
+.card{background:#FFFFFF;border:1px solid #E3E0D9;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;border:1px solid #E3E0D9;border-radius:12px;font-variant-numeric:tabular-nums}
+.t th{text-align:left;font-size:12px;font-weight:600;color:#4A5361;padding:10px 12px;border-bottom:1px solid #E3E0D9;background:#FAF9F7}
+.t td{padding:12px;border-bottom:1px solid #ECEAE5}
+.t tbody tr:last-child td{border-bottom:0}
+.t tfoot td{border-top:1px solid #10161F;border-bottom:0;font-weight:800;background:#FAF9F7}
+.tab{min-height:40px;padding:0 14px;border-radius:10px;font:600 14px Inter,system-ui,sans-serif}
+</style>
+<div style="min-height: 100vh; box-sizing: border-box; background: #F6F5F2; font-family: Inter, system-ui, sans-serif; color: #10161F; display: flex; flex-wrap: wrap">
+  <aside style="flex: 1 1 232px; max-width: 260px; background: #10161F; color: #FFFFFF; padding: 20px 14px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+    <div style="display: flex; align-items: center; gap: 10px; padding: 0 6px">
+      <div style="width: 34px; height: 34px; border-radius: 10px; background: #F28C28; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#10161F" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"></path></svg></div>
+      <span style="font-weight: 800; font-size: 17px">DryWasher</span>
+    </div>
+    <nav class="nav" aria-label="Panel" style="display: flex; flex-direction: column; gap: 2px">
+      <span style="font-size: 11px; font-weight: 700; color: #A9B3BF; padding: 6px 12px; letter-spacing: .06em">ADMİN</span>
+      <a href="Settings.html">Qiymətlər və parametrlər</a>
+      <a href="Zones.html">Zonalar və dayandırma</a>
+      <a href="#">İşçilər və qrafiklər</a>
+      <a href="#" aria-current="page" style="background: #F28C28; color: #10161F; font-weight: 700">Hesabatlar</a>
+      <a href="#">Geri qaytarma təsdiqləri</a>
+    </nav>
+  </aside>
+
+  <main style="flex: 999 1 640px; min-width: 0; padding: 24px 28px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+    <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+      <h1 style="flex: 1 1 240px; margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em">Hesabatlar</h1>
+      <label for="from" style="font-size: 13px; font-weight: 600; color: #4A5361">Tarix</label>
+      <input id="from" type="date" value="2026-12-01" style="height: 44px; box-sizing: border-box; border: 1px solid #D8D4CC; border-radius: 12px; padding: 0 12px; font: 500 14px Inter, system-ui, sans-serif">
+      <label for="to" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Son tarix</label>
+      <input id="to" type="date" value="2026-12-19" style="height: 44px; box-sizing: border-box; border: 1px solid #D8D4CC; border-radius: 12px; padding: 0 12px; font: 500 14px Inter, system-ui, sans-serif">
+      <button style="height: 44px; padding: 0 16px; border: 0; border-radius: 12px; background: #F28C28; color: #10161F; font: 700 14px Inter, system-ui, sans-serif">Excel-ə ixrac</button>
+    </header>
+
+    <div role="tablist" aria-label="Hesabat növü" style="display: flex; flex-wrap: wrap; gap: 6px">
+      <button role="tab" aria-selected="false" class="tab" style="border: 1px solid #D8D4CC; background: #FFFFFF; color: #2F3845">Gəlir</button>
+      <button role="tab" aria-selected="false" class="tab" style="border: 1px solid #D8D4CC; background: #FFFFFF; color: #2F3845">Sifarişlər</button>
+      <button role="tab" aria-selected="false" class="tab" style="border: 1px solid #D8D4CC; background: #FFFFFF; color: #2F3845">Ləğvlər</button>
+      <button role="tab" aria-selected="false" class="tab" style="border: 1px solid #D8D4CC; background: #FFFFFF; color: #2F3845">Reytinq</button>
+      <button role="tab" aria-selected="true" class="tab" style="border: 1px solid #10161F; background: #10161F; color: #FFFFFF">İşçi</button>
+      <button role="tab" aria-selected="false" class="tab" style="border: 1px solid #D8D4CC; background: #FFFFFF; color: #2F3845">Nağd balanslar</button>
+    </div>
+
+    <section class="card" role="tabpanel">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px"><h2 style="margin: 0; font-size: 17px; font-weight: 700">İşçi hesabatı · 1–19 dekabr</h2><span style="font-size: 13px; color: #4A5361">Maaşı mühasibatlıq bu cədvələ görə hesablayır</span></div>
+      <div style="overflow-x: auto">
+        <table class="t" style="min-width: 820px">
+          <thead><tr><th scope="col" style="width: 19%">İşçi</th><th scope="col" style="width: 13%; text-align: right">Bitən yumalar</th><th scope="col" style="width: 15%; text-align: right">Məbləğ, AZN</th><th scope="col" style="width: 15%; text-align: right">Çay pulu (kart)</th><th scope="col" style="width: 12%; text-align: right">Gecikmə</th><th scope="col" style="width: 14%; text-align: right">“Gedə bilmirəm”</th><th scope="col" style="width: 12%; text-align: right">Orta reytinq</th></tr></thead>
+          <tbody>
+            <tr><td style="font-weight: 700">Elvin M.</td><td style="text-align: right">86</td><td style="text-align: right">1 548.00</td><td style="text-align: right">41.00</td><td style="text-align: right">2</td><td style="text-align: right">1</td><td style="text-align: right">4.7</td></tr>
+            <tr><td style="font-weight: 700">Kamran Q.</td><td style="text-align: right">74</td><td style="text-align: right">1 302.00</td><td style="text-align: right">28.00</td><td style="text-align: right; color: #B42318; font-weight: 700">5</td><td style="text-align: right">0</td><td style="text-align: right">4.4</td></tr>
+            <tr><td style="font-weight: 700">Orxan B.</td><td style="text-align: right">69</td><td style="text-align: right">1 236.00</td><td style="text-align: right">33.00</td><td style="text-align: right">1</td><td style="text-align: right">2</td><td style="text-align: right">4.8</td></tr>
+            <tr><td style="font-weight: 700">Ramil H.</td><td style="text-align: right">81</td><td style="text-align: right">1 470.00</td><td style="text-align: right">37.00</td><td style="text-align: right">0</td><td style="text-align: right">0</td><td style="text-align: right">4.9</td></tr>
+          </tbody>
+          <tfoot><tr><td>Cəm</td><td style="text-align: right">310</td><td style="text-align: right">5 556.00</td><td style="text-align: right">139.00</td><td style="text-align: right">8</td><td style="text-align: right">3</td><td style="text-align: right">4.7</td></tr></tfoot>
+        </table>
+      </div>
+    </section>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 20px">
+      <section class="card">
+        <h2 style="margin: 0; font-size: 17px; font-weight: 700">Gəlir · qısa</h2>
+        <table class="t">
+          <thead><tr><th scope="col" style="width: 60%">Maddə</th><th scope="col" style="width: 40%; text-align: right">AZN</th></tr></thead>
+          <tbody>
+            <tr><td>Kartla</td><td style="text-align: right">3 912.00</td></tr>
+            <tr><td>Nağd</td><td style="text-align: right">1 644.00</td></tr>
+            <tr><td>Zona haqları (yuxarıdakılara daxil)</td><td style="text-align: right">[MƏBLƏĞ]</td></tr>
+            <tr><td>İlk yuma endirimləri</td><td style="text-align: right">− 312.00</td></tr>
+            <tr><td>Geri qaytarmalar</td><td style="text-align: right">− 45.00</td></tr>
+            <tr><td>Çay pulu (işçilərə)</td><td style="text-align: right">139.00</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="card">
+        <h2 style="margin: 0; font-size: 17px; font-weight: 700">Ləğvlər · səbəbə görə</h2>
+        <table class="t">
+          <thead><tr><th scope="col" style="width: 70%">Səbəb</th><th scope="col" style="width: 30%; text-align: right">Say</th></tr></thead>
+          <tbody>
+            <tr><td>Müştəri ləğv etdi</td><td style="text-align: right">14</td></tr>
+            <tr><td>Müştəri tapılmadı</td><td style="text-align: right">6</td></tr>
+            <tr><td>İşçisiz qaldı</td><td style="text-align: right">3</td></tr>
+            <tr><td>Kart bloku alınmadı</td><td style="text-align: right">4</td></tr>
+            <tr><td>İşçi gecikdi, müştəri ləğv etdi</td><td style="text-align: right">2</td></tr>
+            <tr><td>Dispetçer ləğv etdi</td><td style="text-align: right">1</td></tr>
+            <tr><td>Hava şəraiti (dayandırma)</td><td style="text-align: right">11</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+  </main>
+</div>
+</body>
+</html>

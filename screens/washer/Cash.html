@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<title>Nağd balans və hesabatım</title>
+</head>
+<body>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}body{overflow-x:hidden}
+a{color:#F28C28;text-decoration:none}a:hover{color:#FFB46B}
+.stat{background:#18212C;border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.li{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;font-size:14px;border-bottom:1px solid #2D3A49}
+</style>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #0E141C; font-family: Inter, system-ui, sans-serif; color: #F2F4F6; display: flex; flex-direction: column; overflow: hidden">
+  <div style="padding: 56px 16px 12px"><h1 style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Nağd və hesabatım</h1></div>
+
+  <div style="flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 0 16px">
+    <section aria-label="Nağd balans" style="background: #F2F4F6; color: #10161F; border-radius: 20px; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 14px; font-weight: 600; color: #2F3845">Nağd balans</span><span style="font-size: 12px; color: #4A5361">hədd 300 AZN</span></div>
+      <span style="font-size: 36px; font-weight: 800; letter-spacing: -0.03em">45.00 AZN</span>
+      <div role="progressbar" aria-label="Həddə qədər" aria-valuemin="0" aria-valuemax="300" aria-valuenow="45" style="height: 8px; border-radius: 8px; background: #D8DDE3; overflow: hidden"><div style="width: 15%; height: 100%; background: #10161F"></div></div>
+      <span style="font-size: 13px; line-height: 1.45; color: #2F3845">Pulu ofisə təhvil verin. Dispetçer qəbul edəndə balans təhvil məbləği qədər azalır.</span>
+      <div style="display: flex; flex-direction: column">
+        <div class="li" style="border-bottom-color: #D8DDE3"><span>10:12 · Təbriz küç. 5</span><strong>15.00</strong></div>
+        <div class="li" style="border-bottom: 0"><span>11:40 · Bakıxanov küç. 21 · 2 maşın</span><strong>30.00</strong></div>
+      </div>
+    </section>
+
+    <div style="display: flex; justify-content: space-between; align-items: center">
+      <h2 style="margin: 0; font-size: 17px; font-weight: 700">Hesabatım</h2>
+      <div role="group" aria-label="Dövr" style="display: flex; gap: 2px; background: #18212C; border-radius: 999px; padding: 3px">
+        <button aria-pressed="true" style="min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: #F2F4F6; color: #10161F; font: 700 13px Inter, system-ui, sans-serif">Bu gün</button>
+        <button aria-pressed="false" style="min-height: 44px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: #A9B3BF; font: 600 13px Inter, system-ui, sans-serif">Bu ay</button>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+      <div class="stat"><span style="font-size: 12px; font-weight: 600; color: #A9B3BF">Bitən yumalar</span><span style="font-size: 22px; font-weight: 800">3</span></div>
+      <div class="stat"><span style="font-size: 12px; font-weight: 600; color: #A9B3BF">Çay pulu (kartla)</span><span style="font-size: 22px; font-weight: 800">3.00 AZN</span></div>
+      <div class="stat"><span style="font-size: 12px; font-weight: 600; color: #A9B3BF">Gecikmələr</span><span style="font-size: 22px; font-weight: 800">0</span></div>
+      <div class="stat"><span style="font-size: 12px; font-weight: 600; color: #A9B3BF">“Gedə bilmirəm”</span><span style="font-size: 22px; font-weight: 800">0</span></div>
+    </div>
+
+    <div style="display: flex; flex-direction: column">
+      <h2 style="margin: 0 0 4px; font-size: 15px; font-weight: 700; color: #A9B3BF">Təhvillər</h2>
+      <div class="li"><span>17 dek · qəbul edən: Aynur</span><strong>120.00 AZN</strong></div>
+      <div class="li" style="border-bottom: 0"><span>14 dek · qəbul edən: Aynur</span><strong>95.00 AZN</strong></div>
+    </div>
+  </div>
+
+  <nav aria-label="Əsas menyu" style="background: #121A23; border-top: 1px solid #2D3A49; padding: 6px 8px 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
+    <a href="Today.html" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 12px; font-weight: 600; color: #A9B3BF"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"></path></svg>Sifarişlər</a>
+    <a href="#" aria-current="page" style="min-height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 12px; font-weight: 800; color: #F2F4F6"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#F28C28" stroke-width="2.2" stroke-linecap="round"><rect x="2.5" y="6" width="19" height="12" rx="2"></rect><circle cx="12" cy="12" r="2.5"></circle></svg>Nağd və hesabat</a>
+  </nav>
+</div>
+</body>
+</html>
